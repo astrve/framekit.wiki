@@ -1,4 +1,3 @@
-@'
 ## Start Here
 - [Home](Home)
 - [Installation](Installation)
@@ -31,4 +30,3 @@
 - [Contributing](Contributing)
 - [Roadmap](Roadmap)
 - [Release 2.0.0](Release-2.0.0)
-'@ | Set-Content "_Sidebar.md" -Encoding UTF8
